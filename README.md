@@ -44,6 +44,16 @@ To enable autocomplete for `.umpire.json` files:
   ```
 - **SchemaStore**: Submission to the [SchemaStore](https://www.schemastore.org/) catalog is on the roadmap. The schema uses draft-07, which is the version SchemaStore recommends.
 
+## Agent Skills
+
+Install the official Umpire [Agent Skills](https://github.com/umpire-tools/umpire-skills) so coding agents model `.umpire.json` schemas and Composition Profiles using existing primitives:
+
+```bash
+npx skills add umpire-tools/umpire-skills@umpire
+```
+
+Language runtime skills (`umpire-ts`, `umpire-go`, `umpire-rust`, `umpire-py`, `umpire-blood`) live in the same repository.
+
 ## Versioning
 
 This repository uses semver tags (e.g., `v1.0.0`). Bump the tag whenever the schema or the fixture contract changes in a way that requires port updates.

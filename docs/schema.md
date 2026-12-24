@@ -20,7 +20,7 @@ The `type` field discriminates between rule variants.
 | `enabledWhen` | `field`, `when` | Enable a field when an expression is true |
 | `disables` | `source` / `when`, `targets` | Disable target fields when a source is satisfied |
 | `requires` | `field`, (`dependency` \| `dependencies` \| `when`) | Require a dependency before a field is enabled |
-| `fairWhen` | `field`, `when` | Mark a field as foul when an expression is true |
+| `fairWhen` | `field`, `when` | Keep an enabled, satisfied field fair when `when` is true; mark it foul (`fair: false`) when false |
 | `check` | `field`, `op` (and validator params) | Attach a portable validator to a field |
 | `oneOf` | `group`, `branches` | Present exactly one named branch |
 | `anyOf` | `rules` | At least one nested rule must pass |
