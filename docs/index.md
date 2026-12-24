@@ -50,3 +50,15 @@ https://spec.umpire.tools/profiles/json-schema/v1/profile.schema.json
 ```
 
 The profile is versioned independently from the base Umpire schema.
+
+## Agent Skills
+
+Install the official [Agent Skills](https://github.com/umpire-tools/umpire-skills) so coding assistants author `.umpire.json` schemas and Composition Profiles cleanly without inventing missing primitives:
+
+```bash
+# Core mental model, modeling patterns, and .umpire.json v1.2 spec
+npx skills add umpire-tools/umpire-skills@umpire
+
+# Optional language runtime skills (umpire-ts, umpire-go, umpire-rust, umpire-py, umpire-blood)
+npx skills add umpire-tools/umpire-skills
+```

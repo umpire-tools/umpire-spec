@@ -13,6 +13,7 @@ export default defineConfig({
       { text: 'Schema Reference', link: '/schema' },
       { text: 'JSON Schema Profile', link: '/profiles' },
       { text: 'Integrating', link: '/integrating' },
+      { text: 'Skills', link: 'https://github.com/umpire-tools/umpire-skills' },
       { text: 'GitHub', link: 'https://github.com/umpire-tools/umpire-spec' },
     ],
     sidebar: [
